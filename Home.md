@@ -1,7 +1,7 @@
 # Welcome to the App-Script wiki!
 
 ## Sample Source Data
-<img width="596" alt="image" src="https://user-images.githubusercontent.com/32377618/169701937-c702d4a3-e389-4686-a46e-08cffc49900f.png">
+<img width="591" alt="image" src="https://user-images.githubusercontent.com/32377618/169701982-243a48c0-2a64-48da-9ac3-7967c1736f64.png">
 
 
 

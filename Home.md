@@ -6,5 +6,6 @@
 
 
 ## Sample Report
-<img width="612" alt="image" src="https://user-images.githubusercontent.com/32377618/169682887-19b3dea3-3a11-42a8-bd04-5abe0d57aee7.png">
+<img width="587" alt="image" src="https://user-images.githubusercontent.com/32377618/169701808-76a5c13e-2ad4-4fd7-9a4e-45cde0b648a1.png">
+
 
